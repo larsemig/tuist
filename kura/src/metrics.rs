@@ -1964,6 +1964,7 @@ impl Metrics {
         self.backfill_initial_cycle_mode.set(mode);
     }
 
+
     pub fn set_backfill_ring_fullness_percent(&self, percent: u64) {
         self.backfill_ring_fullness_percent
             .set(i64::try_from(percent).unwrap_or(i64::MAX));
