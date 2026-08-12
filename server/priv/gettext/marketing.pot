@@ -92,7 +92,8 @@ msgstr ""
 #: lib/tuist_web/marketing/components/marketing_layout_components/navbar_new.html.heex:504
 #: lib/tuist_web/marketing/controllers/marketing_controller.ex:745
 #: lib/tuist_web/marketing/controllers/marketing_html/blog_post.html.heex:10
-#: lib/tuist_web/marketing/live/marketing_blog_live.html.heex:13
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog.html.heex:13
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:4
 #: lib/tuist_web/marketing/live/marketing_blog_post_live.ex:52
 #: lib/tuist_web/marketing/live/marketing_blog_post_live.html.heex:13
 #, elixir-autogen, elixir-format
@@ -831,7 +832,7 @@ msgstr ""
 msgid "Pull requests merged"
 msgstr ""
 
-#: lib/tuist_web/marketing/live/marketing_blog_live.ex:116
+#: lib/tuist_web/marketing/live/marketing_blog_live.ex:150
 #: lib/tuist_web/marketing/structured_markup.ex:188
 #, elixir-autogen, elixir-format
 msgid "Read engaging stories and expert insights."
@@ -2307,7 +2308,10 @@ msgstr ""
 msgid "Air"
 msgstr ""
 
-#: lib/tuist_web/marketing/live/marketing_blog_live.html.heex:61
+#: lib/tuist_web/marketing/live/marketing_blog_live.ex:193
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog.html.heex:61
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:13
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:35
 #: lib/tuist_web/marketing/live/marketing_changelog_live.html.heex:14
 #, elixir-autogen, elixir-format
 msgid "All"
@@ -3089,4 +3093,29 @@ msgstr ""
 #: lib/tuist_web/marketing/controllers/marketing_html/about_new.html.heex:46
 #, elixir-autogen, elixir-format
 msgid "teams to scale with joy"
+msgstr ""
+
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:61
+#, elixir-autogen, elixir-format
+msgid "Clear search"
+msgstr ""
+
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:100
+#, elixir-autogen, elixir-format
+msgid "Grid view"
+msgstr ""
+
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:108
+#, elixir-autogen, elixir-format
+msgid "List view"
+msgstr ""
+
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:76
+#, elixir-autogen, elixir-format
+msgid "Search"
+msgstr ""
+
+#: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:52
+#, elixir-autogen, elixir-format
+msgid "Search..."
 msgstr ""

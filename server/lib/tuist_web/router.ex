@@ -147,6 +147,7 @@ defmodule TuistWeb.Router do
     plug Localization, :redirect_to_localized_route
     plug Localization, :put_locale
     plug TuistWeb.Marketing.Design
+    plug TuistWeb.Marketing.Preferences
   end
 
   pipeline :browser_docs do

@@ -23,6 +23,7 @@ import { DitherPing } from "./hooks/dither-ping.js";
 import { CustomersDitherDots } from "./hooks/customers-dither-dots.js";
 import { CustomersDitherLine } from "./hooks/customers-dither-line.js";
 import { DitherBlocks } from "./hooks/dither-blocks.js";
+import { BlogViewPreference } from "./hooks/blog-view-preference.js";
 
 const Hooks = {
   PlatformBackground,
@@ -50,6 +51,7 @@ const Hooks = {
   LogoTransition,
   CacheChart,
   CounterAnimation,
+  BlogViewPreference,
 };
 
 export { Hooks };
