@@ -94,8 +94,9 @@ msgstr ""
 #: lib/tuist_web/marketing/controllers/marketing_html/blog_post.html.heex:10
 #: lib/tuist_web/marketing/live/marketing_blog_live/blog.html.heex:13
 #: lib/tuist_web/marketing/live/marketing_blog_live/blog_new.html.heex:4
-#: lib/tuist_web/marketing/live/marketing_blog_post_live.ex:52
-#: lib/tuist_web/marketing/live/marketing_blog_post_live.html.heex:13
+#: lib/tuist_web/marketing/live/marketing_blog_post_live.ex:69
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post.html.heex:13
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:6
 #, elixir-autogen, elixir-format
 msgid "Blog"
 msgstr ""
@@ -474,6 +475,7 @@ msgstr ""
 #: lib/tuist_web/marketing/controllers/marketing_html/home_new.html.heex:1022
 #: lib/tuist_web/marketing/controllers/marketing_html/pricing.html.heex:10
 #: lib/tuist_web/marketing/controllers/marketing_html/pricing.html.heex:28
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:101
 #, elixir-autogen, elixir-format
 msgid "Get started"
 msgstr ""
@@ -1053,6 +1055,7 @@ msgstr ""
 #: lib/tuist_web/marketing/controllers/marketing_html/home.html.heex:45
 #: lib/tuist_web/marketing/controllers/marketing_html/home_new.html.heex:37
 #: lib/tuist_web/marketing/controllers/marketing_html/home_new.html.heex:1028
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:107
 #: lib/tuist_web/marketing/live/marketing_customers_live.html.heex:35
 #, elixir-autogen, elixir-format
 msgid "Talk to us"
@@ -1116,7 +1119,7 @@ msgstr ""
 #: lib/tuist_web/marketing/controllers/marketing_controller.ex:788
 #: lib/tuist_web/marketing/controllers/marketing_controller.ex:843
 #: lib/tuist_web/marketing/controllers/marketing_controller.ex:884
-#: lib/tuist_web/marketing/live/marketing_blog_post_live.ex:51
+#: lib/tuist_web/marketing/live/marketing_blog_post_live.ex:68
 #, elixir-autogen, elixir-format
 msgid "Tuist"
 msgstr ""
@@ -1571,6 +1574,7 @@ msgid "Onboarded"
 msgstr ""
 
 #: lib/tuist_web/marketing/controllers/marketing_html/case_study.html.heex:60
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:33
 #, elixir-autogen, elixir-format
 msgid "Read next"
 msgstr ""
@@ -1599,7 +1603,8 @@ msgstr ""
 
 #: lib/tuist_web/marketing/controllers/marketing_html/blog_post.html.heex:39
 #: lib/tuist_web/marketing/controllers/marketing_html/case_study.html.heex:95
-#: lib/tuist_web/marketing/live/marketing_blog_post_live.html.heex:42
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post.html.heex:42
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:98
 #, elixir-autogen, elixir-format
 msgid "AI moves fast. So should your builds."
 msgstr ""
@@ -2988,6 +2993,7 @@ msgstr ""
 
 #: lib/tuist_web/marketing/controllers/marketing_html/about_new.html.heex:193
 #: lib/tuist_web/marketing/controllers/marketing_html/home_new.html.heex:1019
+#: lib/tuist_web/marketing/live/marketing_blog_post_live/blog_post_new.html.heex:96
 #, elixir-autogen, elixir-format
 msgid "What are you waiting for?"
 msgstr ""
